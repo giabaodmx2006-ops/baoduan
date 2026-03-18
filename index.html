@@ -1,11 +1,181 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-    <title>my Website</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Cá Nhân</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f6f9;
+        }
+
+        .cv-container {
+            display: flex;
+            max-width: 900px;
+            margin: 30px auto;
+            background: #fff;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        /* LEFT */
+        .left {
+            width: 35%;
+            background: #1e293b;
+            color: #fff;
+            padding: 25px;
+        }
+
+        .left h2 {
+            margin-bottom: 10px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 5px;
+        }
+
+        .left p {
+            font-size: 14px;
+            margin: 8px 0;
+        }
+
+        /* RIGHT */
+        .right {
+            width: 65%;
+            padding: 30px;
+        }
+
+        .name {
+            font-size: 28px;
+            font-weight: bold;
+            color: #1e293b;
+        }
+
+        .job-title {
+            color: #2563eb;
+            margin-bottom: 20px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section h2 {
+            color: #1e293b;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .skill-bar {
+            background: #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .skill-bar div {
+            height: 8px;
+            background: #2563eb;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e0e7ff;
+            color: #1e3a8a;
+            padding: 4px 8px;
+            margin: 3px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Hello World</h1>
-    <p>Website đầu tiên của tôi</p>
+
+<div class="cv-container">
+
+    <!-- LEFT -->
+    <div class="left">
+        <h2>Liên hệ</h2>
+        <p>📧 bao@gmail.com</p>
+        <p>📱 0123 456 789</p>
+        <p>📍 TP. Hồ Chí Minh</p>
+
+        <h2>Kỹ năng</h2>
+        <p>HTML</p>
+        <div class="skill-bar"><div style="width: 90%"></div></div>
+
+        <p>CSS</p>
+        <div class="skill-bar"><div style="width: 85%"></div></div>
+
+        <p>JavaScript</p>
+        <div class="skill-bar"><div style="width: 75%"></div></div>
+
+        <h2>Công cụ</h2>
+        <span class="tag">Git</span>
+        <span class="tag">VS Code</span>
+        <span class="tag">Figma</span>
+
+        <h2>Kỹ năng mềm</h2>
+        <ul>
+            <li>Làm việc nhóm</li>
+            <li>Giải quyết vấn đề</li>
+            <li>Quản lý thời gian</li>
+        </ul>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+        <div class="name">Trần Gia bảo </div>
+        <div class="job-title">Web Developer | IT Student</div>
+
+        <div class="section">
+            <h2>Mục tiêu nghề nghiệp</h2>
+            <p>
+                Mong muốn trở thành Web Developer chuyên nghiệp, xây dựng các sản phẩm web chất lượng cao, 
+                tối ưu trải nghiệm người dùng và đảm bảo tính bảo mật.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Học vấn</h2>
+            <p><strong>Ngành Công nghệ Thông tin</strong></p>
+            <p>Văn Lang University</p>
+        </div>
+
+        <div class="section">
+            <h2>Dự án</h2>
+            <p><strong>Food Journeys (Web App)</strong></p>
+            <ul>
+                <li>Phát triển giao diện bằng HTML, CSS, JavaScript</li>
+                <li>Thiết kế UI/UX thân thiện người dùng</li>
+                <li>Làm việc nhóm và quản lý code bằng Git</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Kiến thức bổ sung</h2>
+            <ul>
+                <li>Cơ bản về Network Security</li>
+                <li>Responsive Design</li>
+                <li>REST API (cơ bản)</li>
+            </ul>
+        </div>
+
+    </div>
+
+</div>
+
 </body>
 </html>
